@@ -3,12 +3,12 @@ import { Navbar } from "./Navbar.jsx";
 
 export function Layout() {
   return (
-    <div>
+    <div className="flex min-h-dvh flex-col bg-background font-sans text-foreground antialiased">
       <Navbar />
-      <main className="container" style={{ padding: "18px 0 60px" }}>
+      <main className="container flex-1 py-6 pb-16">
         <Outlet />
       </main>
-      <footer className="container muted" style={{ padding: "26px 0 40px", borderTop: "1px solid rgba(255,255,255,0.1)" }}>
+      <footer className="container border-t border-border py-7 pb-10 text-sm text-muted-foreground">
         Built with React + Express + MongoDB.
       </footer>
     </div>
