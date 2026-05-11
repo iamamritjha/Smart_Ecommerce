@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ## E‑Commerce System (Node/Express, React, MongoDB)
 
 This project is a production-ready e‑commerce system with:
@@ -104,3 +105,6 @@ This project is a production-ready e‑commerce system with:
   - `VITE_API_BASE_URL` = your Render backend URL (example: `https://your-backend.onrender.com`)
 
 
+=======
+# Smart_Ecommerce
+>>>>>>> 049fe556d8d3a01a3aa4c677fd8aa1ec9cb6d54e
